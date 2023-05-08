@@ -7,7 +7,7 @@
 - **[MySQL](https://www.mysql.com)**
 
 
-##Upgrading Ubuntu
+## Update and Upgrade Ubuntu
 ```
 sudo apt update 
 sudo apt upgrade -y
@@ -21,7 +21,7 @@ sudo apt install maven openjdk-17-jre docker.io docker-compose
 ```
 Instala o Maven, o OpenJDK17, o docker e o Docker compose
 
-*Install Maven, OpenJDK17, Docker and Docker compose*
+## Install Maven, OpenJDK17, Docker and Docker compose
 ```
 sudo groupadd docker
 sudo usermod -aG docker $USER
@@ -129,13 +129,17 @@ Clona o projeto do meu repositório
 
 *Clone my repository project into the local machine*
 
+
+Executa o projeto e gera o arquivo api-0.0.1-SNAPSHOT.jar dentro da pasta target
+
+## Build the project and generate the file api-0.0.1-SNAPSHOT.jar inside the target folder
+Executa o projeto e gera o arquivo api-0.0.1-SNAPSHOT.jar dentro da pasta target
+
 ```
 mvn clean package -DskipTests
 ```
-Executa o projeto e gera o arquivo api-0.0.1-SNAPSHOT.jar dentro da pasta target
 
-*Build the project and generate the file api-0.0.1-SNAPSHOT.jar inside the target folder*
-
+## Run the application with the config and connection data
 ```
 java -jar -DDATASOURCE_URL=jdbc:mysql://localhost/vollmed_api -DDATASOURCE_USERNAME=vollmed -DDATASOURCE_PASSWORD=p^IMJ2D-iWQ^Jf= api-0.0.1-SNAPSHOT.jar -Dspring.profiles.active=prod
 ```
