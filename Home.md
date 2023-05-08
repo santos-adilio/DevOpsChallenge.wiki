@@ -1,13 +1,13 @@
 # Como Instalar / How to Install
 
-[Ubuntu 22.04](https://releases.ubuntu.com/jammy/)</br>
-[Java 17](https://www.oracle.com/java)</br>
-[Spring Boot 3](https://spring.io/projects/spring-boot)</br>
-[Maven](https://maven.apache.org/)</br>
-[MySQL](https://www.mysql.com/)</br>
-[Hibernate](https://hibernate.org/)</br>
-[Flyway](https://flywaydb.org/)</br>
-[Lombok](https://projectlombok.org/)</br>
+- **[Ubuntu 22.04](https://releases.ubuntu.com/jammy/)**
+- **[Java 17](https://www.oracle.com/java)**
+- **[Spring Boot 3](https://spring.io/projects/spring-boot)**
+- **[Maven](https://maven.apache.org)**
+- **[MySQL](https://www.mysql.com)**
+- **[Hibernate](https://hibernate.org)**
+- **[Flyway](https://flywaydb.org)**
+- **[Lombok](https://projectlombok.org)**
 
 
 ##Upgrading Ubuntu
