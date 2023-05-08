@@ -1,5 +1,5 @@
 # Como Instalar / How to Install
-```
+
 [Ubuntu 22.04](https://releases.ubuntu.com/jammy/)
 [Java 17](https://www.oracle.com/java)
 [Spring Boot 3](https://spring.io/projects/spring-boot)
@@ -8,7 +8,7 @@
 [Hibernate](https://hibernate.org/)
 [Flyway](https://flywaydb.org/)
 [Lombok](https://projectlombok.org/)
-```
+
 
 ##Upgrading Ubuntu
 ```
